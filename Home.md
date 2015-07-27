@@ -5,7 +5,31 @@ Feel free to browse any of the pages.
 
 ##[1.0: How to Program with PL/0](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/How-to-Program-with-PL-0#10-how-to-program-with-pl0)
 
+### x
+
+### x
+
+### x
+
+### x
+
+### x
+
+### x
+
+### x
+
+### x
+
+### x
+
+### x
+
 ##[2.0: Build, Compile, and Execute PL/0 programs](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Build,-Compile,-and-Execute-PL-0-programs#20-build-compile-and-execute-pl0-programs)
+
+### [2.1 Building the Compiler](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Build,-Compile,-and-Execute-PL-0-programs#21---building-the-compiler)
+
+### [2.2 Executing the Compiler](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Build,-Compile,-and-Execute-PL-0-programs#22---executing-the-compiler)
 
 ##[3.0: EBNF Grammar of PL/0](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/EBNF-Grammar-of-PL-0#30-ebnf-grammar-of-pl0)
 
