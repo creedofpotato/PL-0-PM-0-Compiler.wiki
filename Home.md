@@ -13,7 +13,7 @@ Feel free to browse any of the pages.
 
 ### [1.4 Statements](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/How-to-Program-with-PL-0#14---statements)
 
-### [1.5 Procedures](1.5 Procedures)
+### [1.5 Procedures](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/How-to-Program-with-PL-0#15---procedures)
 
 
 ##[2.0: Build, Compile, and Execute PL/0 programs](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Build,-Compile,-and-Execute-PL-0-programs#20-build-compile-and-execute-pl0-programs)
