@@ -65,17 +65,55 @@ Since a constant needs a value, we can declare a constant using the syntax const
 
 ##1.2	Operators
 
+Operators are important for any variables in PL/0. They are how you compare, perform mathematical operations on, or assign values to variables. Expressions will be explained in the following section, so for now, simply become familiar with the concepts introduced in this section.
+
 ###1.2.1	Assignment
+
+Assignment, or giving a value to a variable, is very easy in PL/0. All you have to do is type the name of the variable you wish to assign a value to, followed by “:=”, then by whatever you want to put into this variable. You can have any number of mathematical operations after the “:=”, as long as your line ends with a semicolon and you close all parenthesis.
 
 ###1.2.2	Relational Operators
 
+Relational operators are comparisons between two numbers. This is important for some code you’ll see later.
+
+They consist of the following symbols:
+
+    Symbol	What it does
+    Odd 	tests if an expression is odd
+    =	constant definition or check is two expressions are equal
+    <>	test that two expressions do not equal eachother
+    <	tests that left expression is less than right expression
+    <=	tests that left expression is less than or equal to right expression
+    >	tests that left expression is greater than right expression
+    >=	 tests that left expression is greater than or equal to right expression
+
+_Relational Operators_
+
 ###1.2.3	Mathematical Operators
+
+These are what you should already know and love: math. All basic operations are supported (adding, subtracting, multiplying, and dividing).
+
+To use use them, you simply enter a number or expression, then the operator (for example, “+”), followed by the number or expression you wish to use for the operation. 
+
+The basic order of operations is followed, and parenthesis are included.
 
 ##1.3	Expressions
 
+Expressions are defined as a series of numbers, variables, and mathematical operators, in appropriate order. Put more simply, they are mathematical expressions.
+
+For example, “3+(4-2)” is an expression.
+
+An example using variables: “a+b-c*(60-5+d)”
+
+It is important to note that PL/0 does not understand the convention that “5(6+1)” is equivalent to “5*(6+1)”, and will error if it sees this used. You must include an operator between every variable and number. 
+For a more exact definition of an expression, see section 3. 
+
 ##1.4	Statements
 
+A statement is what PL/0 mainly deals with. It is the bulk of the code, and encompasses a large majority of all possible practices. 
+
 ###1.4.1	Assignments
+
+Assignment, though previously explained, is a statement. Here we can see an example with the variable w being assigned the value of 0. 
 
     var w;
     begin
@@ -85,6 +123,8 @@ Since a constant needs a value, we can declare a constant using the syntax const
 _Assignment in PL/0_
 
 ###1.4.2	Read and Write
+
+Reading and writing is important if you want the user’s input for the program. If you want the user to enter a value, you can use “read”, and if you want the user to see the value of a variable or constant, you can use “write”. 
 
     var x,w;
     begin
@@ -98,7 +138,12 @@ _Assignment in PL/0_
 
 _Read and Write in PL/0_
 
+Read and write support only one variable or constant name before the semicolon.
+
 ###1.4.3	While Do
+
+While do statements are loops with a condition attached. They are declared using the conventions shown below.
+For while do, you must present a condition using conditional operators. If this is evaluated as false, the program will end the loop.
 
     var w;
     begin
@@ -107,6 +152,8 @@ _Read and Write in PL/0_
     end.
 
 _While,Do  in PL/0_
+
+Anything contained after the do will repeat until the condition is proven false. As with all loops, there is a danger of looping forever if implemented poorly. 
 
     var x,w;
     begin
@@ -120,7 +167,11 @@ _While,Do  in PL/0_
 
 _While,Do with Begin,End in PL/0_
 
+If you wish to execute more than one statement after the do, you must encompass them in a begin end statement. 
+
 ###1.4.4	If, Then, Else
+
+These operate similarly to while do, except that they do not loop, and only run once. 
 
     var w;
     begin
@@ -128,6 +179,8 @@ _While,Do with Begin,End in PL/0_
     end.
 
 _If,Then in PL/0_
+
+There must be a condition after “if”, followed by “then”. The statement after the then is executed if the condition if true, and skipped if not true. 
 
     var x,w;
     begin
@@ -140,7 +193,13 @@ _If,Then in PL/0_
 
 _If,Then with Begin,End in PL/0_
 
+If you wish to execute more than one statement after the then, you must encompass them in a begin end statement.
+
+If you wish to do some statement if the condition is evaluated as false, you can enter the line “else” followed by the statement you wish to execute. This follows the same conventions as before, where a single line is fine, but multiple lines need a begin end. 
+
 ##1.5	Procedures
+
+These are useful for sectioning off parts of your code. They become separate programs which you can "call" to use.
 
 ###1.5.1	Declaration
 
