@@ -1,8 +1,8 @@
-TABLE OF CONTENTS
+**TABLE OF CONTENTS**
 
 ***
 
-[1.0: How to Program with PL/0](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/How-to-Program-with-PL-0#10-how-to-program-with-pl0)
+**[1.0: How to Program with PL/0](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/How-to-Program-with-PL-0#10-how-to-program-with-pl0)**
 
 [1.1 Data Types](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/How-to-Program-with-PL-0#11--data-types)
 
@@ -16,7 +16,7 @@ TABLE OF CONTENTS
 
 ***
 
-[2.0: Build, Compile, and Execute PL/0 programs](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Build,-Compile,-and-Execute-PL-0-programs#20-build-compile-and-execute-pl0-programs)
+**[2.0: Build, Compile, and Execute PL/0 programs](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Build,-Compile,-and-Execute-PL-0-programs#20-build-compile-and-execute-pl0-programs)**
 
 [2.1 Building the Compiler](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Build,-Compile,-and-Execute-PL-0-programs#21---building-the-compiler)
 
@@ -24,15 +24,15 @@ TABLE OF CONTENTS
 
 ***
 
-[3.0: EBNF Grammar of PL/0](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/EBNF-Grammar-of-PL-0#30-ebnf-grammar-of-pl0)
+**[3.0: EBNF Grammar of PL/0](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/EBNF-Grammar-of-PL-0#30-ebnf-grammar-of-pl0)**
 
 ***
 
-[4.0: Tokens and Reserved Words](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Tokens-and-Reserved-Words#40-tokens-and-reserved-words)
+**[4.0: Tokens and Reserved Words](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Tokens-and-Reserved-Words#40-tokens-and-reserved-words)**
 
 ***
 
-[5.0: Machine Code Instructions in PL/0](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Machine-Code-Instructions-in-PL-0#50-machine-code-instructions-in-pl0)
+**[5.0: Machine Code Instructions in PL/0](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Machine-Code-Instructions-in-PL-0#50-machine-code-instructions-in-pl0)**
 
 [5.1.1 The Stack](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Machine-Code-Instructions-in-PL-0#511-the-stack)
 
@@ -40,4 +40,4 @@ TABLE OF CONTENTS
 
 ***
 
-[6.0: Error Codes](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Error-Codes#60-error-codes)
+**[6.0: Error Codes](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Error-Codes#60-error-codes)**
