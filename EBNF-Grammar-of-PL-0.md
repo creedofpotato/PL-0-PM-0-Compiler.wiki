@@ -31,7 +31,7 @@ This is read using the following rules:
 
 1. | means “or, but not both”
 
-2. [ ] means an optional item
+2. [ _ ] means an optional item
 
 3. { } means repeat zero or more times
 
