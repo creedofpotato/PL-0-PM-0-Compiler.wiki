@@ -247,6 +247,8 @@ It is also worthy to note that you should do something within the recursive proc
 
 ###1.5.4	Nested Procedures
 
+Nested procedures are extremely similar to normal procedures, except that they operate differently when being called. Here you can see the proper declaration of three nested procedures:
+
     procedure highest;
       procedure middle;
       var a;
@@ -266,3 +268,7 @@ It is also worthy to note that you should do something within the recursive proc
     end;
 
 _Nested Procedure Declaration in PL/0_
+
+They work just as normal procedures do, where you declare the name, then the variables or constants you wish to use. However, the difference is that the procedure declaration isn’t done when a new procedure is declared, therefore “nesting” it. 
+
+This is used in many ways, and its most important property is that the only procedure that can be called by any other part of the program is the one of the lowest level; “highest” in this case. All other procedures, since they are nested into “highest”, can be called by highest only. 
