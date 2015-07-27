@@ -67,29 +67,6 @@ Here are two definitions to make the following table easier to read:
 
 * To pop means to take the number on the top of the stack and remove it or use it for something.
 
-Op Code	Value	Explanation
-1	LIT 0 M	Push a number, M, onto the stack
-2	 OPR 0 0	Return from a function
-	OPR 0 1	Multiply the number on the top of the stack by -1
-	OPR 0 2	Pop the top two numbers on the stack, add them, and push their result
-	OPR 0 3	Pop the top two numbers on the stack, subtract them, and push their result
-	OPR 0 4	Pop the top two numbers on the stack, multiply them, and push their result
-	OPR 0 5	Pop the top two numbers on the stack, divide them, and push their result
-	OPR 0 6	Test if the final number on the stack is odd. If true, it pushes 1. If false, it pushes 0
-	OPR 0 7	Not implemented
-	OPR 0 8	Pop the top two numbers on the stack, and test if they are equal. If true, it pushes 1. If false, it pushes 0.
-	OPR 0 9	Pop the top two numbers on the stack, and test if they are not equal. If true, it pushes 1. If false, it pushes 0.
-	OPR 0 10	Pop the top two numbers on the stack, and test if the first is less than the second. If true, it pushes 1. If false, it pushes 0.
-	OPR 0 11	Pop the top two numbers on the stack, and test if the first is less than or equal to the second. If true, it pushes 1. If false, it pushes 0.
-	OPR 0 12	Pop the top two numbers on the stack, and test if the first is greater than the second. If true, it pushes 1. If false, it pushes 0.
-	OPR 0 13	Pop the top two numbers on the stack, and test if the first is greater than or equal to the second. If true, it pushes 1. If false, it pushes 0.
-3	LOD L M	Push the value contained L levels down, at position M
-4	STO L M	Store the value on the top of the stack L levels down, at position M
-5	CAL L M	Call a procedure, and return to line M when it returns.
-6	INC 0 M	Push the value M onto the top of the  stack
-7	JMP 0 M	Jump to line M
-8	JPC 0 M	If the top of the stack is equal to zero, jump to line M
-9	SIO 0 0	Display the top of the stack to the screen
-	SIO 0 1	Read a value from the screen
-	SIO 0 2	Halt
-Table 5: Machine Code Instructions for PL/0
+![Table](http://i.imgur.com/IV9qWqh.png)
+
+_Machine Code Instructions for PL/0_
