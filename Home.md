@@ -13,5 +13,9 @@ Feel free to browse any of the pages.
 
 ##[5.0: Machine Code Instructions in PL/0](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Machine-Code-Instructions-in-PL-0#50-machine-code-instructions-in-pl0)
 
+### [5.1.1 The Stack](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Machine-Code-Instructions-in-PL-0#511-the-stack)
+
+### [5.1.2 Machine Code Meanings](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Machine-Code-Instructions-in-PL-0#512----machine-code-meanings)
+
 ##[6.0: Error Codes](https://github.com/creedofpotato/PL-0-PM-0-Compiler/wiki/Error-Codes#60-error-codes)
 
