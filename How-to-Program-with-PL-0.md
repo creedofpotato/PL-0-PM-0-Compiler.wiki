@@ -139,3 +139,71 @@ _If,Then in PL/0_
     end.
 
 _If,Then with Begin,End in PL/0_
+
+##1.5	Procedures
+
+###1.5.1	Declaration
+
+To declare procedures, you must first designate the name. This is done using procedure name; followed by the code that you want your procedure to contain. 
+
+This code is encompassed by a begin and end. Notice that the end is followed by a semicolon instead of a period, as seen previously. This is because whatever is contained within a procedure is a series of statements, and not the entire program, like you would expect with main. 
+
+It is important to note that procedures can contain local variables and constants. These are declared in the same way that they were in main, except that they must come after you declare the procedure’s name.  These variables and constants cannot be used in main, and exist only within the procedure. Main cannot see that these variables and constants exist. 
+
+    procedure mult;
+    const j = 1;
+    var i;
+    begin
+      read i;
+      w := w * i * j;
+    end;
+
+_Procedure Declaration in PL/0_
+
+###1.5.2	Calling
+
+To call a procedure, simply use the statement call procedurename; . This can be used anywhere in the code, except for nested procedures, which you will see in section 1.5.4.
+ 
+Procedures can call themselves (see the next section), and main can call any procedure at the lowest level. “Lowest level” designates that any procedures of, for example, level 2, cannot be called by main.
+
+###1.5.3	Recursion
+
+When a procedure calls itself, it practices what is called recursion. 
+
+In recursion, you need two main things: a procedure to call and a return condition. This means that a procedure calls itself a limited number of times, and returns each time after a condition is met. If there is no condition to be met, it is likely that the code would run infinitely or run out of memory. 
+
+It can be described as setting building blocks upon one another. The bottom block is main, and each new block is a procedure call. You call the procedure once, and a new block is added. The procedure does something, then calls itself again. A new block is added, it does its code, and a new block is added. This continues until the condition to return is met- which is when you start removing blocks. You then keep removing blocks until you’re back to main. 
+
+    procedure add;
+    begin
+      w := w + 1;
+      if w < 15 then call add;
+    end;
+
+_Recursive Procedure in PL/0_
+
+We can see that this procedure calls itself if w, a variable from main, is less than 15. In this instance, the procedure adds one to w until it becomes larger than 14. The procedure to run is add, and the return condition is the testing of the variable w, so it is an adequate recursive procedure. 
+
+It is also worthy to note that you should do something within the recursive procedure to change something. If you do not change anything, then your procedure will never return, and keep calling itself until it runs out of memory. 
+
+###1.5.4	Nested Procedures
+
+    procedure highest;
+      procedure middle;
+      var a;
+        procedure lowest;
+        const c = 9;
+          begin
+	      w := c;
+	    end;
+      begin
+        read a;
+        w := 9;
+        call lowest;
+      end;
+    begin
+      w := 7;
+      call middle;
+    end;
+
+_Nested Procedure Declaration in PL/0_
