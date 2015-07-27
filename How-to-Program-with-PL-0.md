@@ -63,3 +63,79 @@ A constant is similar to a variable, except that the value it holds cannot be ch
 
 Since a constant needs a value, we can declare a constant using the syntax const z = 2;. You can once again use commas between the declarations, in the format const z = 2, a = 6,…;. If you look at the sample of code given in the previous section, you can see a correct implementation of a constant. 
 
+##1.2	Operators
+
+###1.2.1	Assignment
+
+###1.2.2	Relational Operators
+
+###1.2.3	Mathematical Operators
+
+##1.3	Expressions
+
+##1.4	Statements
+
+###1.4.1	Assignments
+
+    var w;
+    begin
+      w := 0;
+    end.
+
+_Assignment in PL/0_
+
+###1.4.2	Read and Write
+
+    var x,w;
+    begin
+      x := 99;
+      w := 32;
+      read x;
+      read w;
+      write x;
+      write w;
+    end.
+
+_Read and Write in PL/0_
+
+###1.4.3	While Do
+
+    var w;
+    begin
+      w := 0;
+      while w < 5 w := w + 1;
+    end.
+
+_While,Do  in PL/0_
+
+    var x,w;
+    begin
+      w := 0;
+      while w < 5 do
+      begin
+        w := w * 2;
+        x := x + 1;
+      end;
+    end.
+
+_While,Do with Begin,End in PL/0_
+
+###1.4.4	If, Then, Else
+
+    var w;
+    begin
+      if w > 5 then w := w * 2;
+    end.
+
+_If,Then in PL/0_
+
+    var x,w;
+    begin
+      if w > 5 then
+      begin
+        w := w * 2;
+        x := 1;
+      end;
+    end.
+
+_If,Then with Begin,End in PL/0_
